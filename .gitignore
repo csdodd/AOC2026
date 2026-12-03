@@ -1,0 +1,12 @@
+# Advent of Code asks that puzzle inputs are not shared publicly.
+input.txt
+
+# Build output
+build/
+.gradle/
+.kotlin/
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
